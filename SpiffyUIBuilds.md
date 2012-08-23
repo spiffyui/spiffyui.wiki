@@ -2,11 +2,9 @@
 
 This page shows you everything you would ever want to know about the Spiffy UI build system.  
 
-<wiki:toc max_depth="1" />
-
 # Running the Build
 
-The Spiffy UI build is simple to run and requires very little environment setup.  The only system requires are a Java JDK version 1.6 or greater and [http://ant.apache.org/](Apache Ant).  The build should run everywhere Ant is supported.  We've successfully run the build on:
+The Spiffy UI build is simple to run and requires very little environment setup.  The only system requires are a Java JDK version 1.6 or greater and [Apache Ant](http://ant.apache.org/).  The build should run everywhere Ant is supported.  We've successfully run the build on:
 
    * Fedora
    * Mac OSX
@@ -30,7 +28,7 @@ This build uses the build.xml file from the root of the build which acts as a wr
 
 # The Basics
 
-Spiffy UI builds with Apache Ant.  It also uses [http://ant.apache.org/ivy/](Apache Ivy) to integrate with a [http://nexus.sonatype.org/](Nexus) server. 
+Spiffy UI builds with Apache Ant.  It also uses [Apache Ivy](http://ant.apache.org/ivy/) to integrate with a [Nexus](http://nexus.sonatype.org/) server. 
 
 The build follows these basic logical steps:
 
@@ -41,7 +39,7 @@ The build follows these basic logical steps:
       # Setup framework build variables
       # Resolve external build dependencies
       # Compile Java code
-      # Compile and package the [MavenPlugin Spiffy UI Maven plugin]
+      # Compile and package the MavenPlugin Spiffy UI Maven plugin
       # Minimize JavaScript and CSS
       # Generate JavaDoc
       # Generate JARs
@@ -63,7 +61,7 @@ Spiffy UI is separated into three major sections:
    * Framework (the spiffyui directory)
    * Templates (the spiffyui-template-ant and spiffyui-template-maven directories)
 
-The application is what runs on [http://www.spiffyui.org](SpiffyUI.org).  It also manages the build for the framework and the templates.  
+The application is what runs on [SpiffyUI.org](http://www.spiffyui.org).  It also manages the build for the framework and the templates.  
 
 The output of all of these builds are JAR files and a WAR file.  SpiffyUI.org runs from a single WAR file named spsample.war.  It is generated here:
 
@@ -82,7 +80,7 @@ spiffyui/dist/spiffyui-source.jar
 spiffyui/dist/spiffyui.jar
 </pre>
 
-The spiffyui JAR files are the runtime portion of the Spiffy UI framework.  The spiffytasks JARs are the build time [http://www.spiffyui.org/#!b=speed](Ant tasks included with Spiffy UI).
+The spiffyui JAR files are the runtime portion of the Spiffy UI framework.  The spiffytasks JARs are the build time [Ant tasks included with Spiffy UI](http://www.spiffyui.org/#!b=speed).
 
 It is important to note that these JARs are the entire Spiffy UI framework.  The contents of the Spiffy UI application and the templates are not official parts of the framework and are not deployed to the Nexus server.
 
@@ -115,7 +113,7 @@ The Spiffy UI application uses all of the Spiffy UI Ant tasks, but it must defin
 
 ### Build the Spiffy UI Maven plugin 
 
-The framework build also calls the [MavenPlugin Spiffy UI Maven plugin] build.  This plugin is the only part of the build that uses Maven since you can't build Maven plugins very easily with Ant.  
+The framework build also calls the MavenPlugin Spiffy UI Maven plugin build.  This plugin is the only part of the build that uses Maven since you can't build Maven plugins very easily with Ant.  
 
 The Maven plugin source and the build files are located here:
 
@@ -162,9 +160,9 @@ spiffyui-app/target/www/
 
 ### Checkstyle 
 
-Spiffy UI uses [http://checkstyle.sourceforge.net/](Checkstyle) to enforce coding standards.  The build runs Checkstyle every time and all Checkstyle warnings are build errors.  To say that another way, if you break the Checkstyle rules you break the build.  
+Spiffy UI uses [Checkstyle](http://checkstyle.sourceforge.net/) to enforce coding standards.  The build runs Checkstyle every time and all Checkstyle warnings are build errors.  To say that another way, if you break the Checkstyle rules you break the build.  
 
-You can find out more about our coding styles in the [CommunityGuide Spiffy UI Community Guide].
+You can find out more about our coding styles in the CommunityGuide Spiffy UI Community Guide.
 
 ### Java compile 
 
@@ -176,9 +174,9 @@ spiffyui-app/target/classes/
 
 ### JavaScript and CSS minimization 
 
-The JavaScript in Spiffy UI is first checked with [http://jslint.com/](JSLint) and then compiled with the [http://code.google.com/closure/compiler/](Google Closure Compiler).  Any errors or warnings from either of these tools will be treated as fatal build errors and will halt the build.
+The JavaScript in Spiffy UI is first checked with [JSLint](http://jslint.com/) and then compiled with the [Google Closure Compiler](http://code.google.com/closure/compiler/).  Any errors or warnings from either of these tools will be treated as fatal build errors and will halt the build.
 
-The CSS in Spiffy UI is compressed with the [http://developer.yahoo.com/yui/compressor/](YUI Compressor)
+The CSS in Spiffy UI is compressed with the [YUI Compressor](http://developer.yahoo.com/yui/compressor/)
 
 ### Package our WAR file 
 
@@ -198,7 +196,7 @@ There is also a special target for building the <a href="http://spiffyui-staging
 ant package-appengine-staging
 </pre>
 
-Both of these build targets finish by showing instructions for deploying the build files.  You must have permission to deploy to Google AppEngine and you must have the [http://code.google.com/appengine/downloads.html#Google_App_Engine_SDK_for_Java](AppEngine SDK for Java) installed.
+Both of these build targets finish by showing instructions for deploying the build files.  You must have permission to deploy to Google AppEngine and you must have the [AppEngine SDK for Java](http://code.google.com/appengine/downloads.html#Google_App_Engine_SDK_for_Java) installed.
 
 ## Spiffy UI Framework Build 
 
@@ -206,7 +204,7 @@ The framework build can run stand alone, but it is normally run as part of the a
 
 ### Generate JavaDoc 
 
-The framework generates JavaDoc which becomes the official [http://www.spiffyui.org/javadoc/index.html](Spiffy UI JavaDoc).  
+The framework generates JavaDoc which becomes the official [Spiffy UI JavaDoc](http://www.spiffyui.org/javadoc/index.html).  
 
 ### Generate JARs 
 
@@ -238,7 +236,7 @@ The clearcache target clears out the Ivy cache.  Normally Ivy will only download
 ant run
 </pre>
 
-The run target will run the Spiffy UI application on your machine in a web server running [http://jetty.codehaus.org/jetty/](Jetty).  You must build before you can run the application.
+The run target will run the Spiffy UI application on your machine in a web server running [Jetty](http://jetty.codehaus.org/jetty/).  You must build before you can run the application.
 
 # Deploying Spiffy UI
 
@@ -246,7 +244,7 @@ Once you've built Spiffy UI there are two places you can deploy it too.  The fir
 
 ## Deploying snapshots 
 
-The second type of deployment is publishing artifacts to the Nexus server.  Spiffy UI snapshots are published in the [https://oss.sonatype.org/index.html#nexus-search;quick~spiffyui](Sonatype Open Source Nexus server).  These snapshots are published using the following build command:
+The second type of deployment is publishing artifacts to the Nexus server.  Spiffy UI snapshots are published in the [Sonatype Open Source Nexus server](https://oss.sonatype.org/index.html#nexus-search;quick~spiffyui).  These snapshots are published using the following build command:
 
 <pre>
 ant deploy-snapshot
@@ -254,7 +252,7 @@ ant deploy-snapshot
 
 You must have deploy permissions to deploy Spiffy UI snapshots.  If you feel like you need permissions please tell us why on the Spiffy UI mailing list.
 
-In order to deploy snapshots you must have [http://maven.apache.org/](Apache Maven) installed and you must configure your credentials in your settings.xml file.  The configuration looks like this:
+In order to deploy snapshots you must have [Apache Maven](http://maven.apache.org/) installed and you must configure your credentials in your settings.xml file.  The configuration looks like this:
 
 <pre>
 &lt;settings&gt;
@@ -274,11 +272,11 @@ In order to deploy snapshots you must have [http://maven.apache.org/](Apache Mav
 </pre>
 
 
-The [https://spiffyui.ci.cloudbees.com/](Spiffy UI continuous integration server) will deploy snapshots automatically every four hours.
+The [Spiffy UI continuous integration server](https://spiffyui.ci.cloudbees.com/) will deploy snapshots automatically every four hours.
 
 ## Deploy final releases 
 
-Once we are ready to deploy a final release version of our artifacts we deploy to the Sonatype staging server.  This will eventually push our artifacts to [http://mvnrepository.com/artifact/org.spiffyui/spiffyui](Maven Central).  
+Once we are ready to deploy a final release version of our artifacts we deploy to the Sonatype staging server.  This will eventually push our artifacts to [Maven Central](http://mvnrepository.com/artifact/org.spiffyui/spiffyui).  
 
 <pre>
 ant deploy-staging

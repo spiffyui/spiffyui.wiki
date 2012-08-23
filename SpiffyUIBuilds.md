@@ -2,6 +2,8 @@
 
 This page shows you everything you would ever want to know about the Spiffy UI build system.  
 
+<wiki:toc max_depth="1" />
+
 # Running the Build
 
 The Spiffy UI build is simple to run and requires very little environment setup.  The only system requires are a Java JDK version 1.6 or greater and [Apache Ant](http://ant.apache.org/).  The build should run everywhere Ant is supported.  We've successfully run the build on:
@@ -32,24 +34,24 @@ Spiffy UI builds with Apache Ant.  It also uses [Apache Ivy](http://ant.apache.o
 
 The build follows these basic logical steps:
 
-   # Setup the build variables
-   # Download Apache Ivy if it isn't available
-   # Resolve external runtime dependencies
-   # Build the Spiffy UI framework
-      # Setup framework build variables
-      # Resolve external build dependencies
-      # Compile Java code
-      # Compile and package the MavenPlugin Spiffy UI Maven plugin
-      # Minimize JavaScript and CSS
-      # Generate JavaDoc
-      # Generate JARs
-   # Define build tasks
-   # Package the project templates
-   # Compile GWT
-   # Compile Java
-   # Run Checkstyle
-   # Minimized JavaScript and CSS
-   # Package the WAR file
+   * Setup the build variables
+   * Download Apache Ivy if it isn't available
+   * Resolve external runtime dependencies
+   * Build the Spiffy UI framework
+      * Setup framework build variables
+      * Resolve external build dependencies
+      * Compile Java code
+      * Compile and package the MavenPlugin Spiffy UI Maven plugin
+      * Minimize JavaScript and CSS
+      * Generate JavaDoc
+      * Generate JARs
+   * Define build tasks
+   * Package the project templates
+   * Compile GWT
+   * Compile Java
+   * Run Checkstyle
+   * Minimized JavaScript and CSS
+   * Package the WAR file
 
 That's the basics of the build, now let's look at some of the details.
 

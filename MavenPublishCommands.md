@@ -106,10 +106,10 @@ _*Assumptions*:_
 &lt;/settings&gt;
 </pre>
 
-2. That they have also generated their pgp keys and other prerequisites that are described in the [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide](Sonatype Maven Repository User Guide).
+2. That they have also generated their pgp keys and other prerequisites that are described in the [Sonatype Maven Repository User Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide).
 
 ### Releasing the repository 
 
-Once you've deployed the staging repository you have the option to review the artifacts before releasing them to Maven central.  You must log into the [https://oss.sonatype.org](Sonatype Nexus server), navigate to the staging repositories, and close the repository.  At this point you can test the artifacts and make sure they are ready for release.  
+Once you've deployed the staging repository you have the option to review the artifacts before releasing them to Maven central.  You must log into the [Sonatype Nexus server](https://oss.sonatype.org), navigate to the staging repositories, and close the repository.  At this point you can test the artifacts and make sure they are ready for release.  
 
 Once you've tested the artifacts and are satisfied you're ready to release you can log into the Sonatype Nexus again and release the repository.  At this point the artifacts will be scheduled for synchronization to Maven central.  The complete synchronization process typically takes a few hours.

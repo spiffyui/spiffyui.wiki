@@ -111,11 +111,11 @@ public class Index implements EntryPoint
 
 Checkstyle checks are run as part of each build and every Checkstyle warning generates a build error.  That means if your build works then you're all set.
 
-If you use Eclipse we also have an [http://www.zackgrossbart.com/extras/sonar/EclipseCodeStyle.xml](Eclipse code style configuration) file.
+If you use Eclipse we also have an [Eclipse code style configuration](http://www.zackgrossbart.com/extras/sonar/EclipseCodeStyle.xml) file.
 
 ## Style 
 
-The Spiffy UI application which runs [http://www.spiffyui.org](SpiffyUI.org) contains large amounts of text.  Text in this application follows the [http://en.wikipedia.org/wiki/The_Chicago_Manual_of_Style](Chicago Manual of Style).  If you don't have a copy please feel free to ask questions on the mailing list.
+The Spiffy UI application which runs [SpiffyUI.org](http://www.spiffyui.org) contains large amounts of text.  Text in this application follows the [Chicago Manual of Style](http://en.wikipedia.org/wiki/The_Chicago_Manual_of_Style).  If you don't have a copy please feel free to ask questions on the mailing list.
 
 # Licensing 
 

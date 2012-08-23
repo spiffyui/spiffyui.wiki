@@ -1,0 +1,59 @@
+#summary The Spiffy UI change log
+
+1.2
+--------------------------------------
+  * Upgraded to jQuery 1.8.0.
+  * Upgraded to jQuery UI 1.8.22
+
+1.1
+--------------------------------------
+
+  * Upgraded to jQuery 1.7.2 and jQuery UI 1.8.18.
+  * Fixed bug 37 so we are hiding error messages when we refresh the page.
+  * Enhanced the multi-value suggest box to show selected items in a customizable way and added ways to set/get or add selected options
+
+1.0.4
+--------------------------------------
+
+  * We are now making sure that RESTExceptions only require a code and not a subcode or a reason.  
+  * Fix for bug 36 which enables proper hour and minute parsing for the TimePickerTextBox.
+
+1.0.3
+--------------------------------------
+
+  * Fix for bug 35 which handles error messages for bad logins in Chinese Taiwan locale.
+
+1.0.2
+--------------------------------------
+
+  * Made the container ID of the multi-value suggest box available to other classes.
+  * Bug 34.  Fixed the way Spiffy UI reads localized message bundles so we can properly handle Taiwanese Chinese.
+  * Improved the date handling of dates and times in Chinese locales.
+
+1.0.1
+--------------------------------------
+
+  * It's now possible to store the localization JavaScript files at any location in the WAR when implementation custom locale choosers.
+  * The authentication servlet is now handling white list URL verification properly when one URL is using the default port and the other isn't.
+  * Spiffy UI is not accessing JQuery using the full jQuery variable so Spiffy UI applications can use JQuery compatibility mode.
+  * Upgraded to Closure Compiler version r1810.
+
+1.0
+--------------------------------------
+
+  * Added embedded debug modes for the Ant and Maven projects from the Spiffy UI project creator so you can run a Spiffy project without needing to run Jetty on the command line.
+  * Improved the multi-value select box to support bubbles and better selection UI.
+  * Fixed the classpaths in the Eclipse project for the Spiffy UI project generator files.
+  * Added a lot of testing and and stability.
+
+0.7.9
+--------------------------------------
+
+  * Upgraded to Checkstyle version 5.4
+  * Upgraded to JQuery version 1.7.1
+  * Added the new HistoryTokenListener interface to allow more generic handling of browser history and bookmarking.
+  * Added a new expanding text area widget which grows to show all of the text as the user types.
+  * Added a new toggle listener to the SlideDownPrefsPanel.
+  * Added a new JSLint mojo to the Spiffy UI Maven plugin which allows more configurations and more checking of the JavaScript in a project including excluding files from the JSLint process.
+  * Added a new stubs directory to the Maven project layout which supports JSON stubs for unit testing and mock AJAX implementations.
+  * Upgraded to version r1741 of the Google Closure Compiler.

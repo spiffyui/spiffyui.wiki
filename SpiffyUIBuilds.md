@@ -192,7 +192,7 @@ SpiffyUI.org is hosted on Google AppEngine.  Since App engine can't deploy WAR f
 ant package-appengine
 </pre>
 
-There is also a special target for building the [http://spiffyui-staging.appspot.com/](Spiffy UI staging server).  
+There is also a special target for building the <a href="http://spiffyui-staging.appspot.com/">Spiffy UI staging server</a>.  
 
 <pre>
 ant package-appengine-staging

@@ -2,7 +2,7 @@
 
 1.2
 --------------------------------------
-  * Upgraded to jQuery 1.8.0.
+  * Upgraded to jQuery 1.8.1.
   * Upgraded to jQuery UI 1.8.22
   * Migrated the Spiffy UI source code over to GitHub
 

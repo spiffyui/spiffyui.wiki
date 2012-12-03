@@ -2,9 +2,10 @@
 
 1.2
 --------------------------------------
-  * Upgraded to jQuery 1.8.1.
-  * Upgraded to jQuery UI 1.8.22
-  * Migrated the Spiffy UI source code over to GitHub
+  * Upgraded to jQuery 1.8.3.
+  * Upgraded to jQuery UI 1.8.22.
+  * Migrated the Spiffy UI source code over to GitHub.
+  * Added support for OAuth 2.0 client authentication.
 
 1.1
 --------------------------------------

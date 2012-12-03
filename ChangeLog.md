@@ -1,6 +1,6 @@
 #summary The Spiffy UI change log
 
-1.2
+1.2-SNAPSHOT
 --------------------------------------
   * Upgraded to jQuery 1.8.3.
   * Upgraded to jQuery UI 1.8.22.

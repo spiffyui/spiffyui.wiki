@@ -2,6 +2,7 @@
 
 1.2-SNAPSHOT
 --------------------------------------
+  * Upgraded to GWT 2.5
   * Upgraded to jQuery 1.9.0.
   * Upgraded to jQuery UI 1.9.2.
   * Migrated the Spiffy UI source code over to GitHub.

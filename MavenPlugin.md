@@ -136,7 +136,7 @@ All Java files in the application are stored in the  `src/main/java` directory. 
 The Spiffy UI Maven plugin uses the [YUI compressor](http://developer.yahoo.com/yui/compressor/) for CSS compression.  All files in the `src/main/webapp` directory will be combined and minimized into a single file with the same name as your project.  You can then reference it in your HTML file like this:
 
 <pre>
-<link rel="stylesheet" href="MyProject.min.css">
+&lt;link rel="stylesheet" href="MyProject.min.css"&gt;
 </pre>
 
 The original CSS files are also included in WAR for debugging.  More information about this process is available in the [CSS compression mojo](http://www.spiffyui.org/maven-plugin/css-compress-mojo.html) help page.

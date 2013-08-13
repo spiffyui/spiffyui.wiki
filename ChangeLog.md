@@ -3,10 +3,11 @@
 1.2-SNAPSHOT
 --------------------------------------
   * Upgraded to GWT 2.5.1
-  * Upgraded to jQuery 2.0.0.
+  * Upgraded to jQuery 2.0.3.
   * Upgraded to jQuery UI 1.10.3.
   * Migrated the Spiffy UI source code over to GitHub.
   * Added support for OAuth 2.0 client authentication.
+  * Fixed a couple of dozen small bugs around OAuth integration, UI issues, and general stability.
 
 1.1
 --------------------------------------

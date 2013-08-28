@@ -1,6 +1,6 @@
 #summary The Spiffy UI change log
 
-1.2-SNAPSHOT
+1.2
 --------------------------------------
   * Upgraded to GWT 2.5.1
   * Upgraded to jQuery 2.0.3.

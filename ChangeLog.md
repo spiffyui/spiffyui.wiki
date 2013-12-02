@@ -1,5 +1,9 @@
 #summary The Spiffy UI change log
 
+1.3
+--------------------------------------
+  * This version has just a few bug fixes in the MVSB control and the OAuth support.
+
 1.2
 --------------------------------------
   * Upgraded to GWT 2.5.1

@@ -1,5 +1,14 @@
 #summary The Spiffy UI change log
 
+1.4
+--------------------------------------
+  * The MVSB control will no longer lose focus while updating.
+  * We're now using Checkstyle version 5.7.
+  * Fixed a lot of deprecated compiler warnings when we upgraded to GWT 2.6.
+  * We are now showing the paging controls properly in the MVSB control when the page count equals the total count.
+  * Upgraded to jQuery 2.1.0.
+  * We're avoiding a couple of potential XSS issue in the message util class.
+
 1.3
 --------------------------------------
   * This version has just a few bug fixes in the MVSB control and the OAuth support.

@@ -1,5 +1,3 @@
-#summary The Spiffy UI change log
-
 1.4
 --------------------------------------
   * The MVSB control will no longer lose focus while updating.

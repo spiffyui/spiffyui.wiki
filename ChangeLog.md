@@ -1,3 +1,14 @@
+1.5
+--------------------------------------
+
+  * The sliding grid control is now handling the layout properly when you have wide cells and big cells as the last cell in a column.
+  * We are now showing a better error message when you try access the oauth.html file and it's not in an iFrame.
+  * Upgraded to GWT 2.6.1.  
+  * The RESTility class is now handling empty error responses in a better way with a new type of RESTException.
+  * Updated to jQuery 2.1.1.
+  * Spiffy UI is now being more careful about logging messages to the browser console to avoid a problem in IE 9.
+  * We are now using a short date format for the dates in Spanish and Portuguese since our date library can't handle the proper long date format because of the 'de' in the middle.
+
 1.4
 --------------------------------------
   * The MVSB control will no longer lose focus while updating.

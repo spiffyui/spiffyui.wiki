@@ -3,7 +3,7 @@
 
   * The Spiffy UI Maven plugin is now sorting all CSS and JavaScript files alphabetically before it sends them to their respective compressor utilities.  This makes sure you get a consistent file order on all operating systems.
 
-  * The MVSB control is not properly URL encoding all values to you don't run into trouble searching for values with extended characters in them.
+  * The MVSB control is now properly URL encoding all values to you don't run into trouble searching for values with extended characters in them.
 
   * Upgraded to jQuery UI 1.11.2.
 
